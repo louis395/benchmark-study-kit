@@ -1,0 +1,22 @@
+{
+  "slug": "northwind",
+  "rubric_version": "0.2",
+  "dimensions": [
+    {
+      "id": "tagline",
+      "score": 2,
+      "quotes": ["Expenses that close themselves", "Northwind Pay: expenses that close themselves"],
+      "screenshots": [],
+      "why": "The same line appears on the homepage now and in the Wayback copy from two years ago. Competitors in the benchmark use similar 'automated expenses' claims, so it doesn't reach 3.",
+      "unsure": false
+    },
+    {
+      "id": "voice",
+      "score": 1,
+      "quotes": ["Streamline your spend management with AI-powered workflows"],
+      "screenshots": [],
+      "why": "Generic category language throughout. No recurring phrasing or tone that sets it apart.",
+      "unsure": false
+    }
+  ]
+}

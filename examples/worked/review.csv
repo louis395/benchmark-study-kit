@@ -1,0 +1,4 @@
+slug,dimension,judge_score,scorer_score,flags,judge_why,scorer_why,final_score,decided_by,note,changed_since_decision
+ledgerly,voice,1,2,disagree unsure,Generic claims on every page.,Dry humour in two headlines.,1,Sam,Two jokes aren't a voice. Checked the about page too.,
+spendwise,tagline,3,3,score_3,Unique line held for 3 years.,Distinct and stable.,2,Sam,A competitor in the grid uses almost the same line.,
+tallyho,voice,n/a,1,na_mismatch,Only a holding page was saved.,Generic.,n/a,Sam,Site was a holding page. Excluded from voice totals.,

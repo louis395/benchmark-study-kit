@@ -1,0 +1,7 @@
+{
+  "group_columns": ["category", "region"],
+  "min_group_size": 15,
+  "threshold": [
+    {"min_count": 2, "score_at_least": 2, "dimensions": "all"}
+  ]
+}
